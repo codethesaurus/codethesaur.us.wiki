@@ -14,7 +14,7 @@ A further down the road goal would be to be able to compare other things like da
 
 ## Who is behind this?
 
-The brain behind this is [Sarah Withee](@geekygirlsarah), a polyglot developer who has come to love and appreciate technology and all aspects of it. She's come to appreciate all programming languages for both their pros and cons, and definitely believes the best programming language is the one that solves the task the best (whatever that means).
+The brain behind this is [Sarah Withee](https://twitter.com/geekygirlsarah), a polyglot developer who has come to love and appreciate technology and all aspects of it. She's come to appreciate all programming languages for both their pros and cons, and definitely believes the best programming language is the one that solves the task the best (whatever that means).
 
 ## How does this work?
 
