@@ -11,7 +11,7 @@ The main way this is broken down will be:
 
 ## Website
 
-[[info about site goes here]]
+(info about site goes here)
 
 ## Considerations
 
