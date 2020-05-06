@@ -25,9 +25,11 @@ The following may seem complex, but there are multiple issues that come to light
 6. The project should be as easy to contribute to if you have one month of programming experience or 20 years or programming experience.
 7. Someone who wants to contribute to one language shouldn't be put off by having to filter through other languages.
 8. Some languages are compiled, some are interpreted. Some are designed for desktop/mobile apps and some are designed to run within browsers, are embedded, or have other constraints. These should be accounted for when comparing languages.
-9. It should be simple and easy to add a new language or version.
-10. The end user should have an easy to use site that's accessible.
-11. Opt for accessibility and ease of use over fancy frameworks.
+9. Some concepts exist under different names (ex: Functions, subroutines, and methods are all the same thing)
+10. Languages have constructs that aren't built the same and should be clarified. (Ex: Arrays/lists can always be ints and start at 0, but some start at 1, or might be strings/hashes, or could literally be any other data type)
+11. It should be simple and easy to add a new language or version.
+12. The end user should have an easy to use site that's accessible.
+13. Opt for accessibility and ease of use over fancy frameworks.
 
 ## Programming Language Data
 
